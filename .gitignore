@@ -1,0 +1,34 @@
+# Virtual Environment
+env/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django Database
+db.sqlite3
+
+# Media Files
+media/
+
+# Environment Variables
+.env
+
+# SSL Certificates
+cert.crt
+cert.key
+
+# VS Code
+.vscode/
+
+# Static Files
+staticfiles/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
